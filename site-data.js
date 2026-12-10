@@ -445,8 +445,8 @@ const DEFAULT_SITE_DATA = {
     {
       "title": "Portals",
       "links": [
-        {"label": "iEAM customer portal", "href": "portal-sign-in.html?portal=customer"},
-        {"label": "iEAM partner portal", "href": "portal-sign-in.html?portal=partner"}
+        {"label": "iEAM customer portal", "href": "https://staging.seeingflow.app/portal/customer/"},
+        {"label": "iEAM partner portal", "href": "https://staging.seeingflow.app/portal/partner/"}
       ]
     }
   ],
