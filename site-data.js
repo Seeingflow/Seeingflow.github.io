@@ -445,8 +445,8 @@ const DEFAULT_SITE_DATA = {
     {
       "title": "Portals",
       "links": [
-        "Customer Portal",
-        "Partner Portal"
+        {"label": "iEAM customer portal", "href": "portal-sign-in.html?portal=customer"},
+        {"label": "iEAM partner portal", "href": "portal-sign-in.html?portal=partner"}
       ]
     }
   ],

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>iEAM portal sign-in | Seeingflow</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .portal-page { max-width: 36rem; margin: 12vh auto 0; padding: 0 1.25rem 3rem; }
+    .portal-page h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); margin-top: 1.5rem; }
+    .portal-page label, .portal-page input { display: block; width: 100%; }
+    .portal-page label { font-weight: 500; }
+    .portal-page input { padding: .7rem; margin: .45rem 0 .85rem; border: 1px solid #757575; border-radius: .3rem; font: inherit; }
+    .portal-page :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+    .portal-page .button { min-height: 44px; }
+    .portal-page .link-error { color: #a32222; margin: 0 0 .7rem; }
+  </style>
+  <script type="module" src="portal-sign-in.js"></script>
+</head>
+<body>
+  <main class="portal-page">
+    <a href="index.html">Seeingflow</a>
+    <h1 id="portal-title">iEAM portal sign-in</h1>
+    <p id="portal-instructions">Use the sign-in link provided by your Seeingflow administrator.</p>
+    <form id="portal-link-form" hidden>
+      <label for="portal-link">Your sign-in link</label>
+      <input id="portal-link" type="url" autocomplete="off" spellcheck="false" required>
+      <p id="portal-link-error" class="link-error" role="alert" hidden>Enter the sign-in link for this portal.</p>
+      <button class="button" type="submit">Open sign-in</button>
+    </form>
+    <p style="margin-top: 1.4rem;">Need a link? <a href="contact-us.html">Contact Seeingflow</a>.</p>
+  </main>
+</body>
+</html>
