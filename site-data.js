@@ -200,10 +200,10 @@ const DEFAULT_SITE_DATA = {
   "solutions": [
     {
       "title": "Integrated Enterprise Asset Management System",
-      "text": "A one-stop SaaS platform covering FM, PM, and AM layers for the full property and asset lifecycle.",
+      "text": "Plan inspections, dispatch work orders and review field evidence across sites with Seeingflow iEAM.",
       "cta": "Learn more",
-      "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
-      "body": "Our Integrated Enterprise Asset Management System connects Facility Management, Property Management, and Asset Management workflows in one SaaS environment. It helps teams manage spaces, services, work orders, property operations, asset data, reporting, and long-term portfolio decisions through a unified operational platform.",
+      "image": "assets/uploads/ieam-facilities-inspection.jpg",
+      "body": "Seeingflow iEAM connects facilities operations and asset management across projects. Set up locations, equipment and standard procedures in the project portal. Schedule recurring patrols in each project’s local time, assign work and monitor overdue tickets. Field staff use Seeingflow Staff to follow checklists, scan registered QR labels and save reports, photos or video offline. Evidence syncs when they reconnect, so supervisors can approve work or return it for correction with a clear activity history.",
       "layout": "split",
       "relatedResources": []
     },
