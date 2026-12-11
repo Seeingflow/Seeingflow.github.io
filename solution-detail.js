@@ -112,6 +112,10 @@ function renderSolution() {
   text("solutionSummary", solution.text);
   text("solutionIntroTitle", solution.title);
   text("solutionBody", solution.body || solution.text || "Add the full solution detail body from the admin portal.");
+  if (solutionIndex === 0) {
+    const content = $("ieamProductContent");
+    content.after(content.content.cloneNode(true));
+  }
   $("solutionImage").src = solution.image || data.hero.image;
   $("solutionImage").alt = solution.title;
   $("relatedResources").innerHTML = relatedResources.length

@@ -200,10 +200,10 @@ const DEFAULT_SITE_DATA = {
   "solutions": [
     {
       "title": "Integrated Enterprise Asset Management System",
-      "text": "Plan inspections, dispatch work orders and review field evidence across sites with Seeingflow iEAM.",
+      "text": "Plan inspections, dispatch work orders and review field evidence in one place. Staff can scan equipment labels and save inspection responses offline.",
       "cta": "Learn more",
       "image": "assets/uploads/ieam-facilities-inspection.jpg",
-      "body": "Seeingflow iEAM connects facilities operations and asset management across projects. Set up locations, equipment and standard procedures in the project portal. Schedule recurring patrols in each project’s local time, assign work and monitor overdue tickets. Field staff use Seeingflow Staff to follow checklists, scan registered QR labels and save reports, photos or video offline. Evidence syncs when they reconnect, so supervisors can approve work or return it for correction with a clear activity history.",
+      "body": "Seeingflow iEAM helps facilities teams manage site work across projects. Set up locations, equipment and standard procedures in the project portal, then use Seeingflow Staff to carry out inspections and work orders on site.",
       "layout": "split",
       "relatedResources": []
     },

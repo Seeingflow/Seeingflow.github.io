@@ -823,6 +823,36 @@ h3 { font-size: 21px; }
 .case-intro .button {
   margin-top: 28px;
 }
+.ieam-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 16px;
+  margin: 26px 0 22px;
+}
+.ieam-feature-grid article {
+  padding: 19px 20px;
+  border: 1px solid #d8e5ea;
+  border-radius: 10px;
+  background: #f1f7f8;
+}
+.ieam-feature-grid h3 {
+  margin: 0 0 8px;
+  color: var(--blue);
+  font-size: 18px;
+}
+.ieam-feature-grid p {
+  margin: 0;
+  font-size: 16px;
+}
+.ieam-product-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+}
+.ieam-product-links a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
 .case-aside {
   align-self: start;
   padding: 28px;
