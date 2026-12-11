@@ -845,13 +845,58 @@ h3 { font-size: 21px; }
   font-size: 16px;
 }
 .ieam-product-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 12px;
 }
 .ieam-product-links a {
-  text-decoration: underline;
-  text-underline-offset: .2em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid #cddfeb;
+  border-radius: 10px;
+  background: #fff;
+  color: #173c57;
+  transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.ieam-product-links .ieam-support-link {
+  background: #eaf4fb;
+}
+.ieam-product-links a:hover,
+.ieam-product-links a:focus-visible {
+  border-color: var(--blue);
+  background: #e2f0fa;
+  box-shadow: 0 3px 12px rgba(0, 72, 124, .12);
+}
+.ieam-product-links a:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+.ieam-link-label {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+  line-height: 1.35;
+}
+.ieam-link-label strong {
+  font-size: 16px;
+}
+.ieam-link-label small {
+  color: #415b6e;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.ieam-link-arrow {
+  display: grid;
+  flex: 0 0 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  background: #d9ecf9;
+  color: #00558e;
+  font: 700 18px/1 Arial, sans-serif;
 }
 .case-aside {
   align-self: start;
