@@ -166,12 +166,32 @@ const DEFAULT_SITE_DATA = {
     },
     {
       "type": "Documents",
-      "title": "Seeingflow SaaS User Guide",
-      "text": "A manual that illustrates details of using our SaaS to manage and operate places, pdf format, updated in Mar 2025.",
+      "title": "Seeingflow Project Portal User Guide",
+      "text": "Set up your site, register equipment and schedule inspections.",
       "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80",
-      "body": "documents/sfd-sm-2503.pdf",
+      "body": "documents/Seeingflow-Project-Portal-User-Guide.pdf",
       "layout": "split",
-      "date": "2025-03",
+      "date": "2026-12",
+      "label": "Product"
+    },
+    {
+      "type": "Documents",
+      "title": "Seeingflow Staff App User Guide",
+      "text": "Claim work, scan QR labels and submit evidence on iOS and Android.",
+      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80",
+      "body": "documents/Seeingflow-Staff-App-User-Guide.pdf",
+      "layout": "split",
+      "date": "2026-12",
+      "label": "Product"
+    },
+    {
+      "type": "Documents",
+      "title": "Seeingflow Partner Portal User Guide",
+      "text": "Create projects, manage access and review reports across sites.",
+      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80",
+      "body": "documents/Seeingflow-Partner-Portal-User-Guide.pdf",
+      "layout": "split",
+      "date": "2026-12",
       "label": "Product"
     },
     {

@@ -13,30 +13,8 @@ function normalizeCategory(value = "") {
   return String(value).toLowerCase().replace(/[^a-z]/g, "");
 }
 
-function ensureVideoCloudWhitePaper() {
-  const path = "documents/sfd-wp-vcs-2606.pdf";
-  if (data.resources.some((item) => item?.body === path)) return;
-  data.resources.push({
-    type: "Documents",
-    title: "Seeingflow Video Cloud Solution White Paper",
-    text: "An overview of Seeingflow's video cloud platform for secure, scalable video access, management and intelligent operations.",
-    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80",
-    body: path,
-    layout: "split",
-    date: "2026-06",
-    label: "Solution"
-  });
-}
 
 const DOCUMENT_LABELS = ["All", "General", "Solution", "Product"];
-const DOCUMENT_LABELS_BY_TITLE = {
-  "seeingflow video cloud solution white paper": "Solution",
-  "seeingflow smart carpark solution": "Solution",
-  "seeingflow ai camera solution white paper": "Solution",
-  "seeingflow iot platform white paper": "Product",
-  "seeingflow saas user guide": "Product",
-  "seeingflow general introduction": "General"
-};
 const requestedDocumentLabel = new URLSearchParams(window.location.search).get("label") || "All";
 let activeDocumentLabel = DOCUMENT_LABELS.includes(requestedDocumentLabel) ? requestedDocumentLabel : "All";
 
@@ -244,7 +222,6 @@ function renderDocuments() {
   applyDocumentFilter();
 }
 
-ensureVideoCloudWhitePaper();
 renderShell();
 bindDocumentFilters();
 renderDocuments();
