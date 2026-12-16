@@ -1896,3 +1896,22 @@ textarea { min-height: 124px; resize: vertical; }
     grid-template-columns: 1fr;
   }
 }
+
+#ieam-support { scroll-margin-top: 100px; }
+#ieam-support h3 { margin: 36px 0 18px; font-size: 24px; }
+.ieam-guides { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+.ieam-guides a {
+  padding: 24px; display: flex; flex-direction: column; gap: 12px;
+  text-decoration: none; color: var(--blue); background: #f4f9fd;
+  border: 1px solid #c8dfed; border-radius: 12px;
+}
+.ieam-guides strong { font-size: 22px; }
+.ieam-guides span { color: #233e51; line-height: 1.5; font-size: 16px; }
+.ieam-guides small { display: flex; align-items: center; justify-content: space-between;
+  margin-top: auto; padding-top: 10px; border-top: 1px solid #c8dfed; font-size: 14px; }
+.ieam-guides b { font-size: 24px; line-height: 1.2; }
+.ieam-guides a:hover, .ieam-guides a:focus-visible { border-color: var(--blue); background: #e7f3fb; }
+@media (max-width: 800px) {
+  .ieam-guides { grid-template-columns: 1fr; gap: 12px; }
+  .ieam-guides a { padding: 18px; gap: 8px; }
+}
