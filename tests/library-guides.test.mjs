@@ -61,7 +61,7 @@ test("the library renders all guides and opens Contact Us's Product filter", () 
     structuredClone,
     URLSearchParams
   });
-  for (const file of ["site-data.js", "document-list-filter-state-20260805.js"]) {
+  for (const file of ["site-data.js", "footer-social.js", "document-list-filter-state-20260805.js"]) {
     vm.runInContext(read(file), context);
   }
   assert.equal(element("documentCount").textContent, "8 files in Product");
